@@ -118,13 +118,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Guerrilla Showcasing.md",
+                "file": "Notes/Notes.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Guerrilla Showcasing"
+              "title": "Notes"
             }
           }
         ],
@@ -315,8 +315,8 @@
   },
   "active": "a3d26284e874d0c9",
   "lastOpenFiles": [
-    "Board Game Idea.md",
     "Guerrilla Showcasing.md",
+    "Board Game Idea.md",
     "Shopping List - Board Games.md",
     "Shopping List.md",
     "GRUNND.md",

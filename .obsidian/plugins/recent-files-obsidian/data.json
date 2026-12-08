@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Notes",
+      "path": "Notes/Notes.md"
+    },
+    {
       "basename": "Guerrilla Showcasing",
       "path": "Guerrilla Showcasing.md"
     },
@@ -91,10 +95,6 @@
     {
       "basename": "Portfolio Review",
       "path": "Portfolio Review.md"
-    },
-    {
-      "basename": "Notes",
-      "path": "Notes/Notes.md"
     },
     {
       "basename": "Jira Notes",
