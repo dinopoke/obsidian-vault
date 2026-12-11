@@ -5,6 +5,10 @@
       "path": "Notes/Notes.md"
     },
     {
+      "basename": "Random Games",
+      "path": "Notes/Random Games.md"
+    },
+    {
       "basename": "Guerrilla Showcasing",
       "path": "Guerrilla Showcasing.md"
     },
@@ -131,10 +135,6 @@
     {
       "basename": "Game Mini Projects",
       "path": "Notes/Game Mini Projects.md"
-    },
-    {
-      "basename": "Random Games",
-      "path": "Notes/Random Games.md"
     },
     {
       "basename": "Courage And Spirit",
