@@ -1,6 +1,18 @@
 {
   "recentFiles": [
     {
+      "basename": "Shopping List - Board Games",
+      "path": "Shopping List - Board Games.md"
+    },
+    {
+      "basename": "Shopping List - Video Games",
+      "path": "Shopping List - Video Games.md"
+    },
+    {
+      "basename": "Shopping List",
+      "path": "Shopping List.md"
+    },
+    {
       "basename": "Notes",
       "path": "Notes/Notes.md"
     },
@@ -15,14 +27,6 @@
     {
       "basename": "Board Game Idea",
       "path": "Board Game Idea.md"
-    },
-    {
-      "basename": "Shopping List - Board Games",
-      "path": "Shopping List - Board Games.md"
-    },
-    {
-      "basename": "Shopping List",
-      "path": "Shopping List.md"
     },
     {
       "basename": "GRUNND",
@@ -195,10 +199,6 @@
     {
       "basename": "CodeStyleConventions.doc",
       "path": "file:/Users/dinopoke/Downloads/CodeStyleConventions.doc.md"
-    },
-    {
-      "basename": "Note Template",
-      "path": "templates/Note Template.md"
     }
   ],
   "omittedPaths": [],
