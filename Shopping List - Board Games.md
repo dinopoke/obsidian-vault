@@ -18,3 +18,6 @@ Price Comparison: https://www.boardgameoracle.com/en-AU
 | Ashes Reborn                  |       |                                                                                              |
 | Spirit Island                 |       |                                                                                              |
 | Aeons End                     |       |                                                                                              |
+| Root                          |       |                                                                                              |
+| Arcs                          |       |                                                                                              |
+| Oath                          |       |                                                                                              |
