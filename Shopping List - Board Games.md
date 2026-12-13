@@ -13,3 +13,4 @@ Price Comparison: https://www.boardgameoracle.com/en-AU
 | Radlands Complete Collectors | 99    | https://www.gameology.com.au/products/radlands-collectors-complete-edition                   |
 | Monikers Classics            |       |                                                                                              |
 | Monikers Serious Nonsense    | 33    | https://www.harveynorman.com.au/monikers-serious-nonsense-board-game.html                    |
+| Monikers: Monikers-er        |       |                                                                                              |
