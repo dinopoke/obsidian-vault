@@ -76,3 +76,4 @@ tags:
 | COD:BO3                                            | PS4      | 18  | Hornsby                                                                   |      |
 | COD:IW                                             | PS4      | 20  | Hornsby                                                                   |      |
 | COD:MW Remastered                                  | PS4      | 50  |                                                                           |      |
+| Astral Chain                                       | Switch   | 89  |                                                                           |      |
