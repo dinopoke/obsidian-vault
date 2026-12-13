@@ -13,3 +13,5 @@ Price Comparison: https://www.boardgameoracle.com/en-AU
 | Monikers Classics            |       |                                                                                              |
 | Monikers Serious Nonsense    | 33    | https://www.harveynorman.com.au/monikers-serious-nonsense-board-game.html                    |
 | Monikers: Monikers-er        |       |                                                                                              |
+| Marvel Champions             |       |                                                                                              |
+| Ashes Reborn                 |       |                                                                                              |
