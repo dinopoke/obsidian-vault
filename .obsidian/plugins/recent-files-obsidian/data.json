@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "Private Notes",
+      "path": "private/Private Notes.md"
+    },
+    {
+      "basename": "private-notes",
+      "path": "private/private-notes.md"
+    },
+    {
       "basename": "Shopping List - Board Games",
       "path": "Shopping List - Board Games.md"
     },
@@ -191,14 +199,6 @@
     {
       "basename": "CodeStyleConventions",
       "path": "CodeStyleConventions.md"
-    },
-    {
-      "basename": "Source Control",
-      "path": "Source Control.md"
-    },
-    {
-      "basename": "CodeStyleConventions.doc",
-      "path": "file:/Users/dinopoke/Downloads/CodeStyleConventions.doc.md"
     }
   ],
   "omittedPaths": [],
